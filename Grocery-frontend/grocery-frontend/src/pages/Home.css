@@ -1,0 +1,210 @@
+/* ===================== GLOBAL ===================== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f5f7f6;
+}
+
+/* ===================== PAGE ===================== */
+.home-container {
+  min-height: 100vh;
+  padding: 24px 5%;
+  background: linear-gradient(to bottom, #f1f8e9, #e8f5e9);
+  font-family: "Segoe UI", "Poppins", sans-serif;
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+/* ===================== TITLE ===================== */
+.home-title {
+  text-align: center;
+  font-size: 34px;
+  font-weight: 700;
+  color: #2e7d32;
+  margin-bottom: 32px;
+}
+
+/* ===================== SECTION HEADINGS ===================== */
+.section-title {
+  text-align: center;
+  font-size: 24px;
+  font-weight: 700;
+  margin: 40px 0 20px;
+}
+
+.section-title.veg {
+  color: #2e7d32;
+}
+
+.section-title.nonveg {
+  color: #c62828;
+}
+
+/* ===================== PRODUCT GRID ===================== */
+.product-grid {
+  width: 100%;
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 26px;
+}
+
+/* ===================== PRODUCT CARD ===================== */
+.product-card {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 18px;
+  text-align: center;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* Veg / Non-Veg indicator */
+.veg-card {
+  border-top: 5px solid #4caf50;
+}
+
+.nonveg-card {
+  border-top: 5px solid #e53935;
+}
+
+/* ===================== PRODUCT IMAGE ===================== */
+.product-image {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 14px;
+  margin-bottom: 12px;
+}
+
+/* ===================== PRODUCT TEXT ===================== */
+.product-card h3 {
+  font-size: 18px;
+  margin: 8px 0 4px;
+}
+
+.product-card p {
+  font-size: 15px;
+  color: #616161;
+}
+
+/* ===================== ADD TO CART BUTTON ===================== */
+.product-card button {
+  margin-top: 14px;
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(135deg, #4caf50, #43a047);
+  color: #ffffff;
+  border: none;
+  border-radius: 14px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.product-card button:hover {
+  background: linear-gradient(135deg, #43a047, #2e7d32);
+  box-shadow: 0 10px 20px rgba(76, 175, 80, 0.4);
+}
+
+/* ===================== CART ===================== */
+.cart-box {
+  width: 100%;
+  max-width: 520px;
+  margin: 60px auto 40px;
+  background: #ffffff;
+  padding: 26px;
+  border-radius: 20px;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.12);
+}
+
+/* Cart title */
+.cart-box h2 {
+  text-align: center;
+  color: #2e7d32;
+  margin-bottom: 18px;
+}
+
+/* Cart items */
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px 0;
+  font-size: 15px;
+}
+
+/* Cart total */
+.cart-total {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 14px;
+  font-size: 17px;
+}
+
+/* ===================== PAY BUTTON ===================== */
+.pay-btn {
+  width: 100%;
+  margin-top: 22px;
+  padding: 15px;
+  background: linear-gradient(135deg, #2e7d32, #43a047);
+  color: #ffffff;
+  border: none;
+  border-radius: 16px;
+  font-size: 17px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.pay-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 30px rgba(67, 160, 71, 0.45);
+}
+
+.pay-btn:disabled {
+  background: #bdbdbd;
+  cursor: not-allowed;
+}
+
+/* Empty cart text */
+.empty-cart {
+  text-align: center;
+  font-size: 15px;
+  color: #757575;
+}
+
+/* ===================== ANIMATIONS ===================== */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===================== MOBILE ===================== */
+@media (max-width: 600px) {
+  .home-title {
+    font-size: 26px;
+  }
+
+  .section-title {
+    font-size: 20px;
+  }
+
+  .product-image {
+    height: 140px;
+  }
+}

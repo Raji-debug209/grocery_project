@@ -1,0 +1,83 @@
+/* ===== PAGE CONTAINER ===== */
+.order-history-container {
+  min-height: 100vh;
+  padding: 40px 20px;
+  background: linear-gradient(to bottom, #f1f8e9, #e8f5e9);
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* ===== TITLE ===== */
+.order-history-title {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 30px;
+  color: #2e7d32;
+}
+
+/* ===== EMPTY MESSAGE ===== */
+.empty-orders {
+  text-align: center;
+  font-size: 16px;
+  color: #666;
+}
+
+/* ===== ORDER CARD ===== */
+.order-card {
+  max-width: 600px;
+  margin: 0 auto 25px;
+  background: #ffffff;
+  padding: 22px;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.order-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* ===== ORDER HEADER ===== */
+.order-id {
+  font-size: 18px;
+  margin-bottom: 12px;
+  color: #1b5e20;
+}
+
+/* ===== ORDER ITEMS ===== */
+.order-item {
+  display: flex;
+  justify-content: space-between;
+  font-size: 15px;
+  padding: 4px 0;
+  color: #333;
+}
+
+/* ===== TOTAL ===== */
+.order-total {
+  margin-top: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  color: #2e7d32;
+}
+
+/* ===== BUTTON ===== */
+.cancel-btn {
+  margin-top: 14px;
+  padding: 10px 16px;
+  background: linear-gradient(135deg, #e53935, #c62828);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cancel-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(229, 57, 53, 0.4);
+}
+.order-card {
+  animation: fadeIn 0.5s ease-in-out;
+}

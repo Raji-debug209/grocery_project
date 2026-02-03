@@ -1,0 +1,54 @@
+/* ===== PAGE CONTAINER ===== */
+.view-order-container {
+  min-height: 100vh;
+  padding: 40px 20px;
+  background: linear-gradient(to bottom, #f1f8e9, #e8f5e9);
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* ===== TITLE ===== */
+.view-order-title {
+  text-align: center;
+  font-size: 26px;
+  margin-bottom: 25px;
+  color: #2e7d32;
+}
+
+/* ===== CARD ===== */
+.view-order-card {
+  max-width: 520px;
+  margin: auto;
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 16px;
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* ===== ITEM ROW ===== */
+.view-order-item {
+  display: flex;
+  justify-content: space-between;
+  font-size: 15px;
+  padding: 6px 0;
+  color: #333;
+}
+
+/* ===== TOTAL ===== */
+.view-order-total {
+  margin-top: 14px;
+  font-size: 17px;
+  font-weight: bold;
+  color: #2e7d32;
+  text-align: right;
+}
+
+/* ===== LOADING ===== */
+.view-order-loading {
+  text-align: center;
+  margin-top: 100px;
+  font-size: 18px;
+  color: #555;
+}
+.order-card {
+  animation: fadeIn 0.5s ease-in-out;
+}
